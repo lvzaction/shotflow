@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+*.log
+# roteiros de cliente: não vão pro repositório público
+exemplos/*
+!exemplos/gerar.mjs
+.impeccable
