@@ -11,6 +11,20 @@ npm run dev
 
 Abre em http://localhost:5173. Para gerar a versão estática: `npm run build` (sai em `dist/`).
 
+## Online / instalar no celular
+
+Publicado em **https://lvzaction.github.io/shotflow/** (GitHub Pages, repositório público).
+
+- **Android (Chrome):** abra o link › menu ⋮ › **Instalar app** (ou “Adicionar à tela inicial”).
+- **iPhone/iPad (Safari):** abra o link › Compartilhar › **Adicionar à Tela de Início**.
+- Depois de aberto uma vez, funciona sem internet no set.
+
+Publicar uma versão nova: `npm run deploy` (faz o build e envia `dist/` para o branch `gh-pages`).
+
+Os roteiros de cliente (`exemplos/`) **não vão para o repositório**. Para levá-los ao aparelho, envie
+`exemplos/todos-os-projetos.shotflow.json` (Drive, WhatsApp…) e no app use **⋯ › Importar backup** —
+um arquivo com vários projetos importa todos de uma vez (também dá para escolher vários `.json` juntos).
+
 ## Fluxo
 
 1. **Roteiro** — cole o texto, escolha dividir por parágrafo (linha em branco) ou por frase, e clique em **Gerar shotlist**.
